@@ -28,9 +28,8 @@
         /// </summary>
         private void InitializeComponent()
         {
+            this.components = new System.ComponentModel.Container();
             this.groupBox1 = new System.Windows.Forms.GroupBox();
-            this.btnRegisterLo = new Proyecto.btnPer();
-            this.btnLogin = new Proyecto.btnPer();
             this.label1 = new System.Windows.Forms.Label();
             this.lblConfContra = new System.Windows.Forms.Label();
             this.lblContraseña = new System.Windows.Forms.Label();
@@ -38,8 +37,12 @@
             this.txtPaswdLo = new System.Windows.Forms.TextBox();
             this.txtEmailLo = new System.Windows.Forms.TextBox();
             this.pictureBox1 = new System.Windows.Forms.PictureBox();
+            this.errorProvider1 = new System.Windows.Forms.ErrorProvider(this.components);
+            this.btnRegisterLo = new Proyecto.btnPer();
+            this.btnLogin = new Proyecto.btnPer();
             this.groupBox1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.errorProvider1)).BeginInit();
             this.SuspendLayout();
             // 
             // groupBox1
@@ -59,44 +62,6 @@
             this.groupBox1.Size = new System.Drawing.Size(249, 327);
             this.groupBox1.TabIndex = 13;
             this.groupBox1.TabStop = false;
-            // 
-            // btnRegisterLo
-            // 
-            this.btnRegisterLo.BackColor = System.Drawing.Color.Goldenrod;
-            this.btnRegisterLo.BorderColor = System.Drawing.Color.Gold;
-            this.btnRegisterLo.BorderRadius = 20;
-            this.btnRegisterLo.BorderSize = 0;
-            this.btnRegisterLo.FlatAppearance.BorderSize = 0;
-            this.btnRegisterLo.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnRegisterLo.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnRegisterLo.ForeColor = System.Drawing.SystemColors.ControlLightLight;
-            this.btnRegisterLo.HoverColor = System.Drawing.Color.Khaki;
-            this.btnRegisterLo.Location = new System.Drawing.Point(67, 266);
-            this.btnRegisterLo.Name = "btnRegisterLo";
-            this.btnRegisterLo.Size = new System.Drawing.Size(108, 35);
-            this.btnRegisterLo.TabIndex = 12;
-            this.btnRegisterLo.Text = "Registrarse";
-            this.btnRegisterLo.UseVisualStyleBackColor = false;
-            this.btnRegisterLo.Click += new System.EventHandler(this.btnRegisterLo_Click);
-            // 
-            // btnLogin
-            // 
-            this.btnLogin.BackColor = System.Drawing.Color.Goldenrod;
-            this.btnLogin.BorderColor = System.Drawing.Color.Gold;
-            this.btnLogin.BorderRadius = 20;
-            this.btnLogin.BorderSize = 0;
-            this.btnLogin.FlatAppearance.BorderSize = 0;
-            this.btnLogin.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnLogin.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnLogin.ForeColor = System.Drawing.SystemColors.ControlLightLight;
-            this.btnLogin.HoverColor = System.Drawing.Color.Khaki;
-            this.btnLogin.Location = new System.Drawing.Point(67, 225);
-            this.btnLogin.Name = "btnLogin";
-            this.btnLogin.Size = new System.Drawing.Size(108, 35);
-            this.btnLogin.TabIndex = 12;
-            this.btnLogin.Text = "Entrar";
-            this.btnLogin.UseVisualStyleBackColor = false;
-            this.btnLogin.Click += new System.EventHandler(this.btnLogin_Click);
             // 
             // label1
             // 
@@ -171,6 +136,49 @@
             this.pictureBox1.TabIndex = 12;
             this.pictureBox1.TabStop = false;
             // 
+            // errorProvider1
+            // 
+            this.errorProvider1.BlinkStyle = System.Windows.Forms.ErrorBlinkStyle.NeverBlink;
+            this.errorProvider1.ContainerControl = this;
+            // 
+            // btnRegisterLo
+            // 
+            this.btnRegisterLo.BackColor = System.Drawing.Color.Goldenrod;
+            this.btnRegisterLo.BorderColor = System.Drawing.Color.Gold;
+            this.btnRegisterLo.BorderRadius = 20;
+            this.btnRegisterLo.BorderSize = 0;
+            this.btnRegisterLo.FlatAppearance.BorderSize = 0;
+            this.btnRegisterLo.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnRegisterLo.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnRegisterLo.ForeColor = System.Drawing.SystemColors.ControlLightLight;
+            this.btnRegisterLo.HoverColor = System.Drawing.Color.Khaki;
+            this.btnRegisterLo.Location = new System.Drawing.Point(67, 266);
+            this.btnRegisterLo.Name = "btnRegisterLo";
+            this.btnRegisterLo.Size = new System.Drawing.Size(108, 35);
+            this.btnRegisterLo.TabIndex = 12;
+            this.btnRegisterLo.Text = "Registrarse";
+            this.btnRegisterLo.UseVisualStyleBackColor = false;
+            this.btnRegisterLo.Click += new System.EventHandler(this.btnRegisterLo_Click);
+            // 
+            // btnLogin
+            // 
+            this.btnLogin.BackColor = System.Drawing.Color.Goldenrod;
+            this.btnLogin.BorderColor = System.Drawing.Color.Gold;
+            this.btnLogin.BorderRadius = 20;
+            this.btnLogin.BorderSize = 0;
+            this.btnLogin.FlatAppearance.BorderSize = 0;
+            this.btnLogin.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnLogin.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnLogin.ForeColor = System.Drawing.SystemColors.ControlLightLight;
+            this.btnLogin.HoverColor = System.Drawing.Color.Khaki;
+            this.btnLogin.Location = new System.Drawing.Point(67, 225);
+            this.btnLogin.Name = "btnLogin";
+            this.btnLogin.Size = new System.Drawing.Size(108, 35);
+            this.btnLogin.TabIndex = 12;
+            this.btnLogin.Text = "Entrar";
+            this.btnLogin.UseVisualStyleBackColor = false;
+            this.btnLogin.Click += new System.EventHandler(this.btnLogin_Click);
+            // 
             // FormLogin
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
@@ -183,6 +191,7 @@
             this.groupBox1.ResumeLayout(false);
             this.groupBox1.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.errorProvider1)).EndInit();
             this.ResumeLayout(false);
 
         }
@@ -199,6 +208,7 @@
         private System.Windows.Forms.TextBox txtPaswdLo;
         private System.Windows.Forms.TextBox txtEmailLo;
         private System.Windows.Forms.PictureBox pictureBox1;
+        private System.Windows.Forms.ErrorProvider errorProvider1;
     }
 }
 

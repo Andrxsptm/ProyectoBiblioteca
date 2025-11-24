@@ -20,14 +20,13 @@ namespace Proyecto
 
         private bool isEditMode = false;
         int count = 0; // Variable para contar errores
-        private Label lblError; // etiqueta reutilizable
+        private Label lblError; 
 
         public FormRegister()
         {
             InitializeComponent();
             users = user.ReadUsersJson();
 
-            // Crear la etiqueta de error una sola vez y añadirla al groupBox
             lblError = new Label();
             lblError.AutoSize = true;
             lblError.Visible = false;
@@ -44,8 +43,6 @@ namespace Proyecto
         private void LabelError()
         {
             if (lblError == null) return;
-
-            // si no hay errores mostramos mensaje de éxito (cuando corresponda)
             if (count == 0)
             {
                 lblError.ForeColor = Color.Green;
@@ -58,7 +55,7 @@ namespace Proyecto
                 lblError.Text = "Hay un error en uno de los campos";
                 lblError.Visible = true;
             }
-            else // >1
+            else 
             {
                 lblError.ForeColor = Color.Red;
                 lblError.Text = "Hay errores en varios campos";
@@ -78,8 +75,6 @@ namespace Proyecto
         {
             var isValid = true;
             int countError = 0;
-
-            // limpiar errores previos
             errorProvider1.Clear();
 
             // validar campos vacíos primero
@@ -96,15 +91,13 @@ namespace Proyecto
                     }
                     else
                     {
-                        // restaurar aspecto si está correcto
                         txt.BackColor = Color.LemonChiffon;
                         errorProvider1.SetError(txt, string.Empty);
                     }
                 }
             }
 
-            // validaciones específicas (se hacen una vez)
-            // contraseña mínima
+            // validaciones específicas
             if (!string.IsNullOrEmpty(txtPassword.Text) && txtPassword.Text.Length < 6)
             {
                 isValid = false;
@@ -125,7 +118,6 @@ namespace Proyecto
                 }
                 else
                 {
-                    // si coinciden, asegurar color normal
                     if (!string.IsNullOrWhiteSpace(txtConfPaswd.Text))
                         txtConfPaswd.BackColor = Color.LemonChiffon;
                 }
@@ -144,8 +136,6 @@ namespace Proyecto
                 if (!string.IsNullOrWhiteSpace(txtEmail.Text))
                     txtEmail.BackColor = Color.LemonChiffon;
             }
-
-            // asignar el contador de errores a la variable de clase y actualizar la etiqueta una sola vez
             count = countError;
             LabelError();
 
@@ -183,7 +173,6 @@ namespace Proyecto
                 // contar 0 errores y mostrar etiqueta de éxito
                 count = 0;
                 LabelError();
-
                 DialogResult = DialogResult.OK;
                 Close();
             }
@@ -223,7 +212,7 @@ namespace Proyecto
             DialogResult = DialogResult.OK;
             Close();
             MessageBox.Show("Usuario Registrado correctamente");
-            // timer para que el login se abra a los 2 segundos
+            // timer para que el login se abra a los 3 segundos
             Timer t = new Timer();
             t.Interval = 3000;
             t.Start();

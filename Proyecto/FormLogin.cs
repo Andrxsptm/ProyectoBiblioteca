@@ -8,8 +8,7 @@ namespace Proyecto
 {
     public partial class FormLogin : Form
     {
-        User user = new User();
-        List<User> users;
+        List<User> users = new User().ReadUsersJson() ?? new List<User>();
 
         public FormLogin()
         {
@@ -35,9 +34,13 @@ namespace Proyecto
 
         private void btnLogin_Click(object sender, EventArgs e)
         {
-            string email = txtEmailLo.Text;
-            string password = txtPaswdLo.Text;
-            var userFound = users.Find(u => u.Email == email && u.Password == password);
+            string email = txtEmailLo.Text?.Trim() ?? string.Empty;
+            string password = txtPaswdLo.Text ?? string.Empty;
+
+            var userFound = users.Find(u =>
+                string.Equals(u?.Email, email, StringComparison.OrdinalIgnoreCase)
+                && (u?.Password == password)
+            );
 
             if (userFound != null)
             {
@@ -47,7 +50,9 @@ namespace Proyecto
             }
             else
             {
-                MessageBox.Show("Credenciales inválidas. Inténtalo de nuevo.", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                errorProvider1.SetError(txtEmailLo, "Credencial incorrenta o el usuario no existe");
+                errorProvider1.SetError(txtPaswdLo, "Credencial incorrenta o el usuario no existe");
+
             }
         }
 
