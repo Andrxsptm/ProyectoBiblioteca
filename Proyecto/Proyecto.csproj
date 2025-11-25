@@ -52,6 +52,9 @@
     <Compile Include="btnPer.cs">
       <SubType>Component</SubType>
     </Compile>
+    <Compile Include="CardBook.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
     <Compile Include="Crud_admin.cs">
       <SubType>Form</SubType>
     </Compile>
