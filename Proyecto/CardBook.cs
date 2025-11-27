@@ -162,7 +162,7 @@ namespace Proyecto
             // 
             this.lblGenero.Anchor = System.Windows.Forms.AnchorStyles.Top;
             this.lblGenero.Font = new System.Drawing.Font("Corbel", 10.2F, System.Drawing.FontStyle.Italic, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblGenero.Location = new System.Drawing.Point(82, 311);
+            this.lblGenero.Location = new System.Drawing.Point(81, 311);
             this.lblGenero.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.lblGenero.Name = "lblGenero";
             this.lblGenero.Size = new System.Drawing.Size(94, 23);
@@ -230,7 +230,7 @@ namespace Proyecto
             this.Controls.Add(this.btnFavorites);
             this.Controls.Add(this.picPortada);
             this.Name = "CardBook";
-            this.Size = new System.Drawing.Size(268, 440);
+            this.Size = new System.Drawing.Size(266, 443);
             ((System.ComponentModel.ISupportInitialize)(this.picPortada)).EndInit();
             this.ResumeLayout(false);
 

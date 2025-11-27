@@ -29,16 +29,16 @@
         private void InitializeComponent()
         {
             this.groupBox1 = new System.Windows.Forms.GroupBox();
-            this.label1 = new System.Windows.Forms.Label();
+            this.txtAutor = new System.Windows.Forms.TextBox();
+            this.txtName = new System.Windows.Forms.TextBox();
+            this.btnCancel = new Proyecto.btnPer();
+            this.btnGuard = new Proyecto.btnPer();
+            this.btnImg = new Proyecto.btnPer();
             this.label2 = new System.Windows.Forms.Label();
             this.label3 = new System.Windows.Forms.Label();
-            this.generoComboBox = new System.Windows.Forms.ComboBox();
-            this.btnImg = new Proyecto.btnPer();
-            this.btnGuard = new Proyecto.btnPer();
-            this.txtName = new System.Windows.Forms.TextBox();
-            this.textBox1 = new System.Windows.Forms.TextBox();
-            this.btnCancel = new Proyecto.btnPer();
             this.pictureBoxPortada = new System.Windows.Forms.PictureBox();
+            this.generoComboBox = new System.Windows.Forms.ComboBox();
+            this.label1 = new System.Windows.Forms.Label();
             this.pictureBox1 = new System.Windows.Forms.PictureBox();
             this.groupBox1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBoxPortada)).BeginInit();
@@ -51,7 +51,7 @@
             | System.Windows.Forms.AnchorStyles.Left) 
             | System.Windows.Forms.AnchorStyles.Right)));
             this.groupBox1.BackColor = System.Drawing.Color.White;
-            this.groupBox1.Controls.Add(this.textBox1);
+            this.groupBox1.Controls.Add(this.txtAutor);
             this.groupBox1.Controls.Add(this.txtName);
             this.groupBox1.Controls.Add(this.btnCancel);
             this.groupBox1.Controls.Add(this.btnGuard);
@@ -61,26 +61,90 @@
             this.groupBox1.Controls.Add(this.pictureBoxPortada);
             this.groupBox1.Controls.Add(this.generoComboBox);
             this.groupBox1.Controls.Add(this.label1);
-            this.groupBox1.Location = new System.Drawing.Point(62, 29);
+            this.groupBox1.Location = new System.Drawing.Point(62, 16);
             this.groupBox1.Margin = new System.Windows.Forms.Padding(8, 7, 8, 7);
             this.groupBox1.Name = "groupBox1";
             this.groupBox1.Padding = new System.Windows.Forms.Padding(4);
-            this.groupBox1.Size = new System.Drawing.Size(493, 383);
+            this.groupBox1.Size = new System.Drawing.Size(508, 396);
             this.groupBox1.TabIndex = 14;
             this.groupBox1.TabStop = false;
             // 
-            // label1
+            // txtAutor
             // 
-            this.label1.AutoSize = true;
-            this.label1.BackColor = System.Drawing.Color.Transparent;
-            this.label1.Font = new System.Drawing.Font("Corbel", 20.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label1.ForeColor = System.Drawing.Color.DarkSlateGray;
-            this.label1.Location = new System.Drawing.Point(19, 19);
-            this.label1.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(225, 41);
-            this.label1.TabIndex = 11;
-            this.label1.Text = "Agregar libros";
+            this.txtAutor.BackColor = System.Drawing.Color.LemonChiffon;
+            this.txtAutor.Font = new System.Drawing.Font("Dubai", 8.25F);
+            this.txtAutor.Location = new System.Drawing.Point(303, 175);
+            this.txtAutor.Margin = new System.Windows.Forms.Padding(4);
+            this.txtAutor.Name = "txtAutor";
+            this.txtAutor.Size = new System.Drawing.Size(105, 31);
+            this.txtAutor.TabIndex = 24;
+            // 
+            // txtName
+            // 
+            this.txtName.BackColor = System.Drawing.Color.LemonChiffon;
+            this.txtName.Font = new System.Drawing.Font("Dubai", 8.25F);
+            this.txtName.Location = new System.Drawing.Point(303, 116);
+            this.txtName.Margin = new System.Windows.Forms.Padding(4);
+            this.txtName.Name = "txtName";
+            this.txtName.Size = new System.Drawing.Size(105, 31);
+            this.txtName.TabIndex = 24;
+            // 
+            // btnCancel
+            // 
+            this.btnCancel.BackColor = System.Drawing.Color.Goldenrod;
+            this.btnCancel.BorderColor = System.Drawing.Color.Gold;
+            this.btnCancel.BorderRadius = 20;
+            this.btnCancel.BorderSize = 0;
+            this.btnCancel.FlatAppearance.BorderSize = 0;
+            this.btnCancel.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnCancel.Font = new System.Drawing.Font("Microsoft Sans Serif", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnCancel.ForeColor = System.Drawing.SystemColors.ControlLightLight;
+            this.btnCancel.HoverColor = System.Drawing.Color.Khaki;
+            this.btnCancel.Location = new System.Drawing.Point(362, 316);
+            this.btnCancel.Name = "btnCancel";
+            this.btnCancel.Size = new System.Drawing.Size(103, 34);
+            this.btnCancel.TabIndex = 22;
+            this.btnCancel.Text = "Cancelar";
+            this.btnCancel.UseVisualStyleBackColor = false;
+            this.btnCancel.Click += new System.EventHandler(this.btnCancelar_Click);
+            // 
+            // btnGuard
+            // 
+            this.btnGuard.BackColor = System.Drawing.Color.Goldenrod;
+            this.btnGuard.BorderColor = System.Drawing.Color.Gold;
+            this.btnGuard.BorderRadius = 20;
+            this.btnGuard.BorderSize = 0;
+            this.btnGuard.FlatAppearance.BorderSize = 0;
+            this.btnGuard.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnGuard.Font = new System.Drawing.Font("Microsoft Sans Serif", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnGuard.ForeColor = System.Drawing.SystemColors.ControlLightLight;
+            this.btnGuard.HoverColor = System.Drawing.Color.Khaki;
+            this.btnGuard.Location = new System.Drawing.Point(256, 316);
+            this.btnGuard.Name = "btnGuard";
+            this.btnGuard.Size = new System.Drawing.Size(100, 34);
+            this.btnGuard.TabIndex = 22;
+            this.btnGuard.Text = "Guardar";
+            this.btnGuard.UseVisualStyleBackColor = false;
+            this.btnGuard.Click += new System.EventHandler(this.btnGuardar_Click);
+            // 
+            // btnImg
+            // 
+            this.btnImg.BackColor = System.Drawing.Color.Goldenrod;
+            this.btnImg.BorderColor = System.Drawing.Color.Gold;
+            this.btnImg.BorderRadius = 20;
+            this.btnImg.BorderSize = 0;
+            this.btnImg.FlatAppearance.BorderSize = 0;
+            this.btnImg.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnImg.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnImg.ForeColor = System.Drawing.SystemColors.ControlLightLight;
+            this.btnImg.HoverColor = System.Drawing.Color.Khaki;
+            this.btnImg.Location = new System.Drawing.Point(316, 283);
+            this.btnImg.Name = "btnImg";
+            this.btnImg.Size = new System.Drawing.Size(82, 27);
+            this.btnImg.TabIndex = 21;
+            this.btnImg.Text = "Imagen";
+            this.btnImg.UseVisualStyleBackColor = false;
+            this.btnImg.Click += new System.EventHandler(this.btnSeleccionarImagen_Click);
             // 
             // label2
             // 
@@ -107,6 +171,16 @@
             this.label3.Size = new System.Drawing.Size(56, 22);
             this.label3.TabIndex = 19;
             this.label3.Text = "Titulo";
+            // 
+            // pictureBoxPortada
+            // 
+            this.pictureBoxPortada.Location = new System.Drawing.Point(26, 79);
+            this.pictureBoxPortada.Margin = new System.Windows.Forms.Padding(4);
+            this.pictureBoxPortada.Name = "pictureBoxPortada";
+            this.pictureBoxPortada.Size = new System.Drawing.Size(218, 282);
+            this.pictureBoxPortada.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
+            this.pictureBoxPortada.TabIndex = 14;
+            this.pictureBoxPortada.TabStop = false;
             // 
             // generoComboBox
             // 
@@ -145,89 +219,18 @@
             this.generoComboBox.TabIndex = 13;
             this.generoComboBox.Text = "Genero";
             // 
-            // btnImg
+            // label1
             // 
-            this.btnImg.BackColor = System.Drawing.Color.Goldenrod;
-            this.btnImg.BorderColor = System.Drawing.Color.Gold;
-            this.btnImg.BorderRadius = 20;
-            this.btnImg.BorderSize = 0;
-            this.btnImg.FlatAppearance.BorderSize = 0;
-            this.btnImg.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnImg.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnImg.ForeColor = System.Drawing.SystemColors.ControlLightLight;
-            this.btnImg.HoverColor = System.Drawing.Color.Khaki;
-            this.btnImg.Location = new System.Drawing.Point(316, 283);
-            this.btnImg.Name = "btnImg";
-            this.btnImg.Size = new System.Drawing.Size(82, 27);
-            this.btnImg.TabIndex = 21;
-            this.btnImg.Text = "Imagen";
-            this.btnImg.UseVisualStyleBackColor = false;
-            // 
-            // btnGuard
-            // 
-            this.btnGuard.BackColor = System.Drawing.Color.Goldenrod;
-            this.btnGuard.BorderColor = System.Drawing.Color.Gold;
-            this.btnGuard.BorderRadius = 20;
-            this.btnGuard.BorderSize = 0;
-            this.btnGuard.FlatAppearance.BorderSize = 0;
-            this.btnGuard.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnGuard.Font = new System.Drawing.Font("Microsoft Sans Serif", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnGuard.ForeColor = System.Drawing.SystemColors.ControlLightLight;
-            this.btnGuard.HoverColor = System.Drawing.Color.Khaki;
-            this.btnGuard.Location = new System.Drawing.Point(256, 316);
-            this.btnGuard.Name = "btnGuard";
-            this.btnGuard.Size = new System.Drawing.Size(100, 34);
-            this.btnGuard.TabIndex = 22;
-            this.btnGuard.Text = "Guardar";
-            this.btnGuard.UseVisualStyleBackColor = false;
-            // 
-            // txtName
-            // 
-            this.txtName.BackColor = System.Drawing.Color.LemonChiffon;
-            this.txtName.Font = new System.Drawing.Font("Dubai", 8.25F);
-            this.txtName.Location = new System.Drawing.Point(303, 116);
-            this.txtName.Margin = new System.Windows.Forms.Padding(4);
-            this.txtName.Name = "txtName";
-            this.txtName.Size = new System.Drawing.Size(105, 31);
-            this.txtName.TabIndex = 24;
-            // 
-            // textBox1
-            // 
-            this.textBox1.BackColor = System.Drawing.Color.LemonChiffon;
-            this.textBox1.Font = new System.Drawing.Font("Dubai", 8.25F);
-            this.textBox1.Location = new System.Drawing.Point(303, 175);
-            this.textBox1.Margin = new System.Windows.Forms.Padding(4);
-            this.textBox1.Name = "textBox1";
-            this.textBox1.Size = new System.Drawing.Size(105, 31);
-            this.textBox1.TabIndex = 24;
-            // 
-            // btnCancel
-            // 
-            this.btnCancel.BackColor = System.Drawing.Color.Goldenrod;
-            this.btnCancel.BorderColor = System.Drawing.Color.Gold;
-            this.btnCancel.BorderRadius = 20;
-            this.btnCancel.BorderSize = 0;
-            this.btnCancel.FlatAppearance.BorderSize = 0;
-            this.btnCancel.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnCancel.Font = new System.Drawing.Font("Microsoft Sans Serif", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnCancel.ForeColor = System.Drawing.SystemColors.ControlLightLight;
-            this.btnCancel.HoverColor = System.Drawing.Color.Khaki;
-            this.btnCancel.Location = new System.Drawing.Point(362, 316);
-            this.btnCancel.Name = "btnCancel";
-            this.btnCancel.Size = new System.Drawing.Size(103, 34);
-            this.btnCancel.TabIndex = 22;
-            this.btnCancel.Text = "Cancelar";
-            this.btnCancel.UseVisualStyleBackColor = false;
-            // 
-            // pictureBoxPortada
-            // 
-            this.pictureBoxPortada.Location = new System.Drawing.Point(26, 79);
-            this.pictureBoxPortada.Margin = new System.Windows.Forms.Padding(4);
-            this.pictureBoxPortada.Name = "pictureBoxPortada";
-            this.pictureBoxPortada.Size = new System.Drawing.Size(218, 282);
-            this.pictureBoxPortada.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
-            this.pictureBoxPortada.TabIndex = 14;
-            this.pictureBoxPortada.TabStop = false;
+            this.label1.AutoSize = true;
+            this.label1.BackColor = System.Drawing.Color.Transparent;
+            this.label1.Font = new System.Drawing.Font("Corbel", 20.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label1.ForeColor = System.Drawing.Color.DarkSlateGray;
+            this.label1.Location = new System.Drawing.Point(19, 19);
+            this.label1.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label1.Name = "label1";
+            this.label1.Size = new System.Drawing.Size(225, 41);
+            this.label1.TabIndex = 11;
+            this.label1.Text = "Agregar libros";
             // 
             // pictureBox1
             // 
@@ -271,7 +274,7 @@
         private System.Windows.Forms.ComboBox generoComboBox;
         private System.Windows.Forms.Label label1;
         private System.Windows.Forms.PictureBox pictureBox1;
-        private System.Windows.Forms.TextBox textBox1;
+        private System.Windows.Forms.TextBox txtAutor;
         private System.Windows.Forms.TextBox txtName;
         private btnPer btnCancel;
     }
