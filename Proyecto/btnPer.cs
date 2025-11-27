@@ -10,15 +10,15 @@ namespace Proyecto
     {
         private int borderSize = 0;
         private int borderRadius = 20;
-        private Color borderColor = Color.PaleVioletRed;
-        private Color hoverColor = Color.MediumPurple;
+        private Color borderColor = Color.Gold;
+        private Color hoverColor = Color.Khaki;
         private Color originalBackColor;
 
         public btnPer()
         {
             FlatStyle = FlatStyle.Flat;
             FlatAppearance.BorderSize = 0;
-            BackColor = Color.MediumSlateBlue;
+            BackColor = Color.Goldenrod;
             ForeColor = Color.White;
             originalBackColor = BackColor;
             SetStyle(ControlStyles.SupportsTransparentBackColor, true);

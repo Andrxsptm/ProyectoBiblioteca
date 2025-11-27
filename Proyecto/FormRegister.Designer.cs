@@ -60,10 +60,11 @@
             this.groupBox1.Controls.Add(this.txtPassword);
             this.groupBox1.Controls.Add(this.txtEmail);
             this.groupBox1.Controls.Add(this.txtName);
-            this.groupBox1.Location = new System.Drawing.Point(106, 15);
-            this.groupBox1.Margin = new System.Windows.Forms.Padding(6);
+            this.groupBox1.Location = new System.Drawing.Point(140, 20);
+            this.groupBox1.Margin = new System.Windows.Forms.Padding(8, 7, 8, 7);
             this.groupBox1.Name = "groupBox1";
-            this.groupBox1.Size = new System.Drawing.Size(249, 327);
+            this.groupBox1.Padding = new System.Windows.Forms.Padding(4);
+            this.groupBox1.Size = new System.Drawing.Size(332, 402);
             this.groupBox1.TabIndex = 12;
             this.groupBox1.TabStop = false;
             // 
@@ -77,10 +78,11 @@
             this.btnRegister.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnRegister.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnRegister.ForeColor = System.Drawing.SystemColors.ControlLightLight;
-            this.btnRegister.HoverColor = System.Drawing.Color.DarkKhaki;
-            this.btnRegister.Location = new System.Drawing.Point(73, 273);
+            this.btnRegister.HoverColor = System.Drawing.Color.Khaki;
+            this.btnRegister.Location = new System.Drawing.Point(97, 336);
+            this.btnRegister.Margin = new System.Windows.Forms.Padding(4);
             this.btnRegister.Name = "btnRegister";
-            this.btnRegister.Size = new System.Drawing.Size(94, 38);
+            this.btnRegister.Size = new System.Drawing.Size(125, 47);
             this.btnRegister.TabIndex = 12;
             this.btnRegister.Text = "Registrar";
             this.btnRegister.UseVisualStyleBackColor = false;
@@ -92,9 +94,10 @@
             this.label1.BackColor = System.Drawing.Color.Transparent;
             this.label1.Font = new System.Drawing.Font("Corbel", 20.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label1.ForeColor = System.Drawing.Color.DarkSlateGray;
-            this.label1.Location = new System.Drawing.Point(25, 16);
+            this.label1.Location = new System.Drawing.Point(33, 20);
+            this.label1.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(145, 33);
+            this.label1.Size = new System.Drawing.Size(182, 41);
             this.label1.TabIndex = 11;
             this.label1.Text = "Registrarse";
             // 
@@ -103,9 +106,10 @@
             this.lblConfContra.AutoSize = true;
             this.lblConfContra.Font = new System.Drawing.Font("Corbel", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblConfContra.ForeColor = System.Drawing.Color.DarkSlateGray;
-            this.lblConfContra.Location = new System.Drawing.Point(28, 203);
+            this.lblConfContra.Location = new System.Drawing.Point(37, 250);
+            this.lblConfContra.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.lblConfContra.Name = "lblConfContra";
-            this.lblConfContra.Size = new System.Drawing.Size(139, 13);
+            this.lblConfContra.Size = new System.Drawing.Size(177, 17);
             this.lblConfContra.TabIndex = 1;
             this.lblConfContra.Text = "CONFIRMAR CONTRASEÑA";
             // 
@@ -114,9 +118,10 @@
             this.lblContraseña.AutoSize = true;
             this.lblContraseña.Font = new System.Drawing.Font("Corbel", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblContraseña.ForeColor = System.Drawing.Color.DarkSlateGray;
-            this.lblContraseña.Location = new System.Drawing.Point(28, 156);
+            this.lblContraseña.Location = new System.Drawing.Point(37, 192);
+            this.lblContraseña.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.lblContraseña.Name = "lblContraseña";
-            this.lblContraseña.Size = new System.Drawing.Size(76, 13);
+            this.lblContraseña.Size = new System.Drawing.Size(97, 17);
             this.lblContraseña.TabIndex = 1;
             this.lblContraseña.Text = "CONTRASEÑA";
             // 
@@ -125,9 +130,10 @@
             this.lblCorreo.AutoSize = true;
             this.lblCorreo.Font = new System.Drawing.Font("Corbel", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblCorreo.ForeColor = System.Drawing.Color.DarkSlateGray;
-            this.lblCorreo.Location = new System.Drawing.Point(28, 109);
+            this.lblCorreo.Location = new System.Drawing.Point(37, 134);
+            this.lblCorreo.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.lblCorreo.Name = "lblCorreo";
-            this.lblCorreo.Size = new System.Drawing.Size(49, 13);
+            this.lblCorreo.Size = new System.Drawing.Size(62, 17);
             this.lblCorreo.TabIndex = 1;
             this.lblCorreo.Text = "CORREO";
             // 
@@ -136,9 +142,10 @@
             this.lblName.AutoSize = true;
             this.lblName.Font = new System.Drawing.Font("Corbel", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblName.ForeColor = System.Drawing.Color.DarkSlateGray;
-            this.lblName.Location = new System.Drawing.Point(28, 62);
+            this.lblName.Location = new System.Drawing.Point(37, 76);
+            this.lblName.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.lblName.Name = "lblName";
-            this.lblName.Size = new System.Drawing.Size(52, 13);
+            this.lblName.Size = new System.Drawing.Size(66, 17);
             this.lblName.TabIndex = 1;
             this.lblName.Text = "NOMBRE";
             // 
@@ -146,36 +153,40 @@
             // 
             this.txtConfPaswd.BackColor = System.Drawing.Color.LemonChiffon;
             this.txtConfPaswd.Font = new System.Drawing.Font("Dubai", 8.25F);
-            this.txtConfPaswd.Location = new System.Drawing.Point(31, 221);
+            this.txtConfPaswd.Location = new System.Drawing.Point(41, 272);
+            this.txtConfPaswd.Margin = new System.Windows.Forms.Padding(4);
             this.txtConfPaswd.Name = "txtConfPaswd";
-            this.txtConfPaswd.Size = new System.Drawing.Size(187, 26);
+            this.txtConfPaswd.Size = new System.Drawing.Size(248, 31);
             this.txtConfPaswd.TabIndex = 3;
             // 
             // txtPassword
             // 
             this.txtPassword.BackColor = System.Drawing.Color.LemonChiffon;
             this.txtPassword.Font = new System.Drawing.Font("Dubai", 8.25F);
-            this.txtPassword.Location = new System.Drawing.Point(31, 174);
+            this.txtPassword.Location = new System.Drawing.Point(41, 214);
+            this.txtPassword.Margin = new System.Windows.Forms.Padding(4);
             this.txtPassword.Name = "txtPassword";
-            this.txtPassword.Size = new System.Drawing.Size(187, 26);
+            this.txtPassword.Size = new System.Drawing.Size(248, 31);
             this.txtPassword.TabIndex = 3;
             // 
             // txtEmail
             // 
             this.txtEmail.BackColor = System.Drawing.Color.LemonChiffon;
             this.txtEmail.Font = new System.Drawing.Font("Dubai", 8.25F);
-            this.txtEmail.Location = new System.Drawing.Point(31, 127);
+            this.txtEmail.Location = new System.Drawing.Point(41, 156);
+            this.txtEmail.Margin = new System.Windows.Forms.Padding(4);
             this.txtEmail.Name = "txtEmail";
-            this.txtEmail.Size = new System.Drawing.Size(187, 26);
+            this.txtEmail.Size = new System.Drawing.Size(248, 31);
             this.txtEmail.TabIndex = 3;
             // 
             // txtName
             // 
             this.txtName.BackColor = System.Drawing.Color.LemonChiffon;
             this.txtName.Font = new System.Drawing.Font("Dubai", 8.25F);
-            this.txtName.Location = new System.Drawing.Point(31, 80);
+            this.txtName.Location = new System.Drawing.Point(41, 98);
+            this.txtName.Margin = new System.Windows.Forms.Padding(4);
             this.txtName.Name = "txtName";
-            this.txtName.Size = new System.Drawing.Size(187, 26);
+            this.txtName.Size = new System.Drawing.Size(248, 31);
             this.txtName.TabIndex = 3;
             // 
             // pictureBox1
@@ -183,8 +194,9 @@
             this.pictureBox1.Dock = System.Windows.Forms.DockStyle.Fill;
             this.pictureBox1.Image = global::Proyecto.Properties.Resources.Fondo;
             this.pictureBox1.Location = new System.Drawing.Point(0, 0);
+            this.pictureBox1.Margin = new System.Windows.Forms.Padding(4);
             this.pictureBox1.Name = "pictureBox1";
-            this.pictureBox1.Size = new System.Drawing.Size(464, 361);
+            this.pictureBox1.Size = new System.Drawing.Size(619, 444);
             this.pictureBox1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
             this.pictureBox1.TabIndex = 13;
             this.pictureBox1.TabStop = false;
@@ -196,11 +208,12 @@
             // 
             // FormRegister
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
+            this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(464, 361);
+            this.ClientSize = new System.Drawing.Size(619, 444);
             this.Controls.Add(this.groupBox1);
             this.Controls.Add(this.pictureBox1);
+            this.Margin = new System.Windows.Forms.Padding(4);
             this.Name = "FormRegister";
             this.Text = "FormRegister";
             this.groupBox1.ResumeLayout(false);
