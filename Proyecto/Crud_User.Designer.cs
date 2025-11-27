@@ -42,11 +42,10 @@
             this.bntNuevo = new System.Windows.Forms.ToolStripButton();
             this.toolStrip1 = new System.Windows.Forms.ToolStrip();
             this.toolStripSeparator1 = new System.Windows.Forms.ToolStripSeparator();
-            this.bntFavoritos = new System.Windows.Forms.ToolStripButton();
-            this.toolStripSeparator2 = new System.Windows.Forms.ToolStripSeparator();
             this.pictureBox1 = new System.Windows.Forms.PictureBox();
             this.pictureBox2 = new System.Windows.Forms.PictureBox();
             this.btnTienda = new Proyecto.btnPer();
+            this.toolStripSeparator2 = new System.Windows.Forms.ToolStripSeparator();
             this.menuStrip1.SuspendLayout();
             this.toolStrip1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
@@ -169,11 +168,10 @@
             this.txtBuscar,
             this.toolStripSeparator1,
             this.bntNuevo,
-            this.bntFavoritos,
             this.toolStripSeparator2});
-            this.toolStrip1.Location = new System.Drawing.Point(249, 167);
+            this.toolStrip1.Location = new System.Drawing.Point(276, 168);
             this.toolStrip1.Name = "toolStrip1";
-            this.toolStrip1.Size = new System.Drawing.Size(543, 31);
+            this.toolStrip1.Size = new System.Drawing.Size(467, 31);
             this.toolStrip1.TabIndex = 10;
             this.toolStrip1.Text = "toolStrip1";
             // 
@@ -183,23 +181,6 @@
             this.toolStripSeparator1.ForeColor = System.Drawing.Color.Transparent;
             this.toolStripSeparator1.Name = "toolStripSeparator1";
             this.toolStripSeparator1.Size = new System.Drawing.Size(35, 31);
-            // 
-            // bntFavoritos
-            // 
-            this.bntFavoritos.AccessibleName = "btnFavoritos";
-            this.bntFavoritos.Alignment = System.Windows.Forms.ToolStripItemAlignment.Right;
-            this.bntFavoritos.BackColor = System.Drawing.Color.Goldenrod;
-            this.bntFavoritos.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.bntFavoritos.ForeColor = System.Drawing.Color.DarkSlateGray;
-            this.bntFavoritos.ImageTransparentColor = System.Drawing.Color.Magenta;
-            this.bntFavoritos.Name = "bntFavoritos";
-            this.bntFavoritos.Size = new System.Drawing.Size(105, 28);
-            this.bntFavoritos.Text = "Ver Favoritos";
-            // 
-            // toolStripSeparator2
-            // 
-            this.toolStripSeparator2.Name = "toolStripSeparator2";
-            this.toolStripSeparator2.Size = new System.Drawing.Size(6, 31);
             // 
             // pictureBox1
             // 
@@ -244,6 +225,13 @@
             this.btnTienda.UseVisualStyleBackColor = false;
             this.btnTienda.Click += new System.EventHandler(this.btnTienda_Click);
             // 
+            // toolStripSeparator2
+            // 
+            this.toolStripSeparator2.AutoSize = false;
+            this.toolStripSeparator2.ForeColor = System.Drawing.Color.Transparent;
+            this.toolStripSeparator2.Name = "toolStripSeparator2";
+            this.toolStripSeparator2.Size = new System.Drawing.Size(35, 31);
+            // 
             // Crud_User
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
@@ -287,9 +275,8 @@
         private System.Windows.Forms.ToolStripButton bntNuevo;
         private System.Windows.Forms.ToolStrip toolStrip1;
         private System.Windows.Forms.ToolStripSeparator toolStripSeparator1;
-        private System.Windows.Forms.ToolStripButton bntFavoritos;
-        private System.Windows.Forms.ToolStripSeparator toolStripSeparator2;
         private System.Windows.Forms.PictureBox pictureBox2;
         private btnPer btnTienda;
+        private System.Windows.Forms.ToolStripSeparator toolStripSeparator2;
     }
 }

@@ -28,6 +28,7 @@
         /// </summary>
         private void InitializeComponent()
         {
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(FormAggEdit));
             this.groupBox1 = new System.Windows.Forms.GroupBox();
             this.txtAutor = new System.Windows.Forms.TextBox();
             this.txtName = new System.Windows.Forms.TextBox();
@@ -174,11 +175,13 @@
             // 
             // pictureBoxPortada
             // 
+            this.pictureBoxPortada.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.pictureBoxPortada.Image = ((System.Drawing.Image)(resources.GetObject("pictureBoxPortada.Image")));
             this.pictureBoxPortada.Location = new System.Drawing.Point(26, 79);
             this.pictureBoxPortada.Margin = new System.Windows.Forms.Padding(4);
             this.pictureBoxPortada.Name = "pictureBoxPortada";
             this.pictureBoxPortada.Size = new System.Drawing.Size(218, 282);
-            this.pictureBoxPortada.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
+            this.pictureBoxPortada.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.pictureBoxPortada.TabIndex = 14;
             this.pictureBoxPortada.TabStop = false;
             // 
