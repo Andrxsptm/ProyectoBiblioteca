@@ -48,6 +48,8 @@ namespace Proyecto
             {
                 var card = new CardBook(book, modo: "favoritos");
                 card.DeleteClick += (s, e) => EliminarFavorito(book);
+                // Mostrar y manejar edición desde el PanelTienda
+                card.EditClick += (s, e) => EditarFavorito(book);
                 flowLayoutPanel1.Controls.Add(card);
             }
         }
@@ -60,6 +62,34 @@ namespace Proyecto
                 elementos = elementos.Where(f => f.Id != libro.Id).ToList();
                 Book.FavoritesSave(elementos);
                 MostrarFavoritos(elementos);
+            }
+        }
+
+        private void EditarFavorito(Book libro)
+        {
+            using (var form = new FormAggEdit(libro))
+            {
+                if (form.ShowDialog() == DialogResult.OK)
+                {
+                    // Actualizar favorito con los datos modificados en la lista principal (si existen)
+                    var todos = Book.LoadBooks();
+                    var actualizado = todos.FirstOrDefault(t => t.Id == libro.Id);
+                    if (actualizado != null)
+                    {
+                        var favs = Book.LoadFavorites();
+                        var idx = favs.FindIndex(f => f.Id == libro.Id);
+                        if (idx >= 0)
+                        {
+                            favs[idx].Titulo = actualizado.Titulo;
+                            favs[idx].Autor = actualizado.Autor;
+                            favs[idx].Genero = actualizado.Genero;
+                            favs[idx].Portada = actualizado.Portada;
+                            favs[idx].Imagen = actualizado.Imagen;
+                            Book.FavoritesSave(favs);
+                        }
+                    }
+                    CargarFavoritos();
+                }
             }
         }
 

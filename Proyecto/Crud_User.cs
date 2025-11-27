@@ -32,7 +32,8 @@ namespace Proyecto
             // Libros locales
             books = Book.LoadBooks();
             books = books.OrderBy(l => l.Titulo, StringComparer.OrdinalIgnoreCase).ToList();
-            ViewBooks(books);
+            // Mostrar las tarjetas en modo "crud_user" para que únicamente se muestre el botón de agregar favorito
+            ViewBooks(books, "crud_user");
         }
 
         private void ViewBooks(List<Book> listBooks, string modo = "principal")
